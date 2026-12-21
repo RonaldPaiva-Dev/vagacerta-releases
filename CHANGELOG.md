@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.6.1 (2026-12-21)
+
+- O aviso de "cópia modificada" agora mostra a página oficial de downloads e tem o botão
+  "Baixar a oficial", que abre esta página.
+
 ## 0.6.0 (2026-12-20)
 
 - Seus dados não se perdem mais: atualizar por cima mantém tudo, e o app faz uma cópia automática
