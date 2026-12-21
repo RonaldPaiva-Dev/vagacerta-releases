@@ -1,0 +1,32 @@
+# Mudanças
+
+## 0.6.0 (2026-12-20)
+
+- Seus dados não se perdem mais: atualizar por cima mantém tudo, e o app faz uma cópia automática
+  em `Download/VagaCerta` e, criptografada, no backup do Android.
+- Reinstalou? Os dados voltam sozinhos pelo backup do Android, ou com "Restaurar meus dados" na
+  primeira tela.
+- Perfil › Backup mostra a última cópia automática e tem "Salvar cópia agora".
+
+## 0.5.0 (2026-12-20)
+
+- Proteção do app: código ofuscado, só conexões seguras (HTTPS), chave da IA guardada cifrada no
+  aparelho e logs sem dados pessoais.
+- Aviso se a cópia instalada foi modificada por outra pessoa.
+
+## 0.4.0 (2026-12-20)
+
+- Só vagas reais, sem vagas de exemplo.
+- Gupy no endereço novo, e novas fontes: InHire, Sólides, Remotar, ProgramaThor e Working Nomads,
+  com cerca de 70 páginas de carreira de empresas.
+- Corrigido texto cortado em algumas telas.
+
+## 0.3.1 (2026-12-20)
+
+- Corrigido: o app fechava ao abrir em celulares de verdade. Se a abertura falhar, ele mostra um
+  relatório do erro.
+
+## 0.1.0 a 0.3.0 (2026-12-19)
+
+- Versões de teste, sem download aqui: fechavam ao abrir em celulares de verdade (corrigido na
+  0.3.1).
