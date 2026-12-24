@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.8.2 (2026-12-23)
+
+- O app passa a ser assinado com uma chave nova e mais forte. Instale por cima da versão anterior,
+  sem desinstalar: seus dados continuam. Nada mais mudou.
+
 ## 0.8.1 (2026-12-23)
 
 - Ao criar a senha da cópia dos dados, o app explica por que vale a pena ter uma (botão "Por que
