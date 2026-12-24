@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.8.1 (2026-12-23)
+
+- Ao criar a senha da cópia dos dados, o app explica por que vale a pena ter uma (botão "Por que
+  ter uma senha?").
+
 ## 0.8.0 (2026-12-23)
 
 - Revisão de segurança e privacidade do app inteiro.
