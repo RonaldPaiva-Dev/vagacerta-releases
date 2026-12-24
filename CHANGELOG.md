@@ -1,5 +1,12 @@
 # Mudanças
 
+## 0.7.0 (2026-12-23)
+
+- Nova fonte de vagas: CIEE (estágio e aprendiz), ligada por padrão.
+- Atalhos com aviso para os sites grandes que não liberam as vagas para o app: NUBE, Super
+  Estágios, Companhia de Estágios, CIEE, LinkedIn, Indeed, Catho, Vagas.com e InfoJobs.
+- Este APK não traz a mudança da 0.6.1 (ela volta na 0.8.0). Prefira a versão mais nova.
+
 ## 0.6.1 (2026-12-21)
 
 - O aviso de "cópia modificada" agora mostra a página oficial de downloads e tem o botão
