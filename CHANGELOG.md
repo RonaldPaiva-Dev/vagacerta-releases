@@ -1,5 +1,15 @@
 # Mudanças
 
+## 0.8.0 (2026-12-23)
+
+- Revisão de segurança e privacidade do app inteiro.
+- A chave da IA só é enviada para o serviço de IA que você escolheu.
+- A cópia automática dos dados em `Download/VagaCerta` pode ter senha. Cópias com senha só abrem
+  na 0.8.0 ou mais nova; as antigas, sem senha, continuam abrindo.
+- Seus contatos (e-mail, telefone) não vão mais para a IA.
+- Vagas com texto malicioso ou gigante não travam mais o app.
+- Junta a mudança da 0.6.1 (aviso de cópia modificada com o botão "Baixar a oficial").
+
 ## 0.7.0 (2026-12-23)
 
 - Nova fonte de vagas: CIEE (estágio e aprendiz), ligada por padrão.
