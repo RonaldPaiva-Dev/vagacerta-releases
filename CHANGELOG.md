@@ -1,5 +1,15 @@
 # Mudanças
 
+## 0.9.0 (2026-12-24)
+
+- Muito mais vagas: ao digitar um cargo, o app busca na hora em Empregos.com.br, Gupy, Sólides e
+  Himalayas.
+- O mesmo anúncio publicado em sites diferentes aparece uma vez só.
+- Vagas encerradas saem da lista (as que têm candidatura sua ficam).
+- Fontes novas: Empregos.com.br, SINE Ceará, Trampos, Get on Board, We Work Remotely e mais 26
+  empresas.
+- A tela Fontes mostra quantas vagas você alcança.
+
 ## 0.8.3 (2026-12-24)
 
 - Datas de publicação reais: quando o site não informa a data, a vaga aparece como "sem data", e
