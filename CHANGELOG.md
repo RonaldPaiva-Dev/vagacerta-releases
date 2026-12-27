@@ -1,5 +1,14 @@
 # Mudanças
 
+## 0.8.3 (2026-12-24)
+
+- Datas de publicação reais: quando o site não informa a data, a vaga aparece como "sem data", e
+  não mais como publicada "há 5 min".
+- O app lê todas as vagas de cada fonte (antes parava em 100), e as primeiras já aparecem em
+  segundos.
+- A mesma vaga da Gupy ou da Sólides, vinda de dois lugares, aparece uma vez só.
+- Lista e busca bem mais rápidas.
+
 ## 0.8.2 (2026-12-23)
 
 - O app passa a ser assinado com uma chave nova e mais forte. Instale por cima da versão anterior,
