@@ -1,5 +1,11 @@
 # Mudanças
 
+## 0.9.1 (2026-12-24)
+
+- Carregar as vagas ficou cerca de 3 vezes mais rápido.
+- A busca continua com o app minimizado, com uma notificação de progresso e o botão "Parar".
+- Para quem já tem habilidades de uma área, vagas sem relação com ela aparecem mais abaixo.
+
 ## 0.9.0 (2026-12-24)
 
 - Muito mais vagas: ao digitar um cargo, o app busca na hora em Empregos.com.br, Gupy, Sólides e
