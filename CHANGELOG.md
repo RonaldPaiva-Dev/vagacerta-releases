@@ -1,5 +1,10 @@
 # Mudanças
 
+## 0.9.2 (2026-12-24)
+
+- Corrigido: o app podia fechar quando estava terminando de carregar as vagas.
+- Um backup só, em `Download/VagaCerta`: cada cópia nova substitui a anterior, sem "(1)" e "(2)".
+
 ## 0.9.1 (2026-12-24)
 
 - Carregar as vagas ficou cerca de 3 vezes mais rápido.
