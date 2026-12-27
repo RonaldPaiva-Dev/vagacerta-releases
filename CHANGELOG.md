@@ -1,5 +1,13 @@
 # Mudanças
 
+## 0.9.3 (2026-12-25)
+
+- Menos fechamentos: a leitura dos anúncios gasta muito menos memória.
+- Vagas mais recentes primeiro; as listas mostram até 60 dias, com botão para ver as mais velhas.
+- O app confere no site de origem se a vaga ainda está aberta, e avisa quando ela saiu do ar.
+- Fontes novas: Empregare e mais 178 empresas. Fontes que falham várias vezes descansam um tempo.
+- LinkedIn como atalho no Início.
+
 ## 0.9.2 (2026-12-24)
 
 - Corrigido: o app podia fechar quando estava terminando de carregar as vagas.
