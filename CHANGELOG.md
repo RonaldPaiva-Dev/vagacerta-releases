@@ -1,5 +1,11 @@
 # Mudanças
 
+## 0.10.0 (2026-12-29)
+
+- Visual novo, em tons de azul, com botões e quadros um pouco menos arredondados.
+- Ícone novo: uma lupa com um check. No Android 13 ou mais novo ele também acompanha as cores do tema.
+- Conexão com o SINE Ceará mais confiável em celulares mais antigos.
+
 ## 0.9.3 (2026-12-25)
 
 - Menos fechamentos: a leitura dos anúncios gasta muito menos memória.
