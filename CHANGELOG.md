@@ -1,5 +1,13 @@
 # Mudanças
 
+## 0.11.0 (2026-12-29)
+
+- Termos de Uso, Política de Privacidade e Direitos autorais dentro do app.
+- Na primeira abertura, e uma vez depois de atualizar, a tela "Antes de começar" pede para aceitar
+  os termos. Seus dados continuam todos lá.
+- Os textos ficam sempre em Perfil › Termos e privacidade.
+- O app é para quem tem 14 anos ou mais; até os 17, o responsável precisa concordar.
+
 ## 0.10.0 (2026-12-29)
 
 - Visual novo, em tons de azul, com botões e quadros um pouco menos arredondados.
